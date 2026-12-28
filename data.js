@@ -12,7 +12,7 @@ const SITE={
  projects:[
   {id:"ousa-store",name:"OUSA STORE",cover:["OUSA","WEAR YOUR CONFIDENCE"],cat:["متجر إلكتروني","Online store"],desc:["متجر ملابس وإكسسوارات رجالي: هوديز وجواكت وبناطيل وكوتشيات بستايل راقي.","A men's fashion store: hoodies, jackets, trousers, sneakers and accessories."],url:"https://ousa-store.base44.app/",on:true},
   {id:"mas",name:"MAS",cover:["MAS","FASHION LUX"],cat:["متجر إلكتروني","Online store"],desc:["متجر أزياء نسائية من المصنع مباشرة، جملة وقطاعي، مع شحن لكل محافظات مصر وطلب عبر واتساب.","A factory-direct women's fashion store, wholesale and retail, with shipping across Egypt and WhatsApp ordering."],url:"https://mas-fashion-lux.base44.app",on:true},
-  {id:"4k-sunglasses",name:"4K SUNGLASSES",cover:["4K","SEE THE WORLD IN 4K"],cat:["متجر إلكتروني","Online store"],desc:["متجر نظارات شمسية رجالي وحريمي بهوية سودا وفضي، مع طلب عبر واتساب والدفع عند الاستلام.","A sunglasses store for men and women in black and silver, with WhatsApp ordering and cash on delivery."],url:"https://4k-sunglasses.base44.app",on:true},
+  {id:"4k-sunglasses",name:"4K SUNGLASSES",cover:["4K","SEE THE WORLD IN 4K"],cat:["متجر إلكتروني","Online store"],desc:["متجر نظارات شمسية بمجموعات رجالي ونسائي وللجنسين، مع خدمة عملاء على واتساب.","A sunglasses store with men's, women's and unisex collections, plus WhatsApp support."],url:"https://4k-sunglasses-1.myshopify.com/",on:true},
   {id:"omarx-ai",name:"OMARX AI",cover:["OMARX","YOUR INTELLIGENCE. YOUR UNIVERSE."],cat:["ذكاء اصطناعي","AI"],desc:["مساعد ذكاء اصطناعي، قيد التطوير.","An AI assistant, currently in development."],url:"",on:true}
  ],
  services:[
