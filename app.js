@@ -15,7 +15,7 @@ function details(p){const d=$('#detail'),r=el('div','','row'),b=el('button',t('c
 function projects(){
  const list=SITE.projects.filter(p=>p.on),cats=[...new Set(list.map(p=>p.cat[0]))];
  $('#filters').replaceChildren(...[-1,...cats.keys()].map(i=>{const b=el('button',i<0?t('all'):list.find(p=>p.cat[0]===cats[i]).cat[L],'btn'+(i===filter?' on':''));b.onclick=()=>{filter=i;projects()};return b}));
- $('#projectList').replaceChildren(...list.filter(p=>filter<0||p.cat[0]===cats[filter]).map(p=>{const a=el('article'),r=el('div','','row'),b=el('button',t('details'),'btn');b.onclick=()=>details(p);r.append(b);if(p.url)r.append(link(t('open'),p.url,'btn gold'));const v=el('div','','cover');v.append(el('b',p.cover?p.cover[0]:p.name),el('span',p.cover?p.cover[1]:''));a.append(v,el('h3',p.name),el('p',p.desc[L]),r);tilt(a);return a}));
+ $('#projectList').replaceChildren(...list.filter(p=>filter<0||p.cat[0]===cats[filter]).map(p=>{const a=el('article'),r=el('div','','row'),b=el('button',t('details'),'btn');b.onclick=()=>details(p);r.append(b);if(p.url)r.append(link(t('open'),p.url,'btn gold'));const v=el('div','','cover');v.append(el('b',p.cover?p.cover[0]:p.name),el('span',p.cover?p.cover[1]:''));a.append(v,el('h3',p.name),el('p',p.desc[L]),r);if(p.featured){a.className='featured';v.prepend(el('i',L?'★ My strongest work':'★ أقوى أعمالي'))}tilt(a);return a}));
 }
 function render(){
  const h=document.documentElement;h.lang=L?'en':'ar';h.dir=L?'ltr':'rtl';

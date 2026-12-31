@@ -75,3 +75,12 @@ article{transition:transform .2s}
 #cur{position:fixed;left:0;top:0;width:28px;height:28px;margin:-14px;border:1px solid var(--lg);border-radius:50%;pointer-events:none;z-index:20}
 #cur.on{width:52px;height:52px;margin:-26px;background:#d4af3722}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:0;padding-top:0}.stage{order:0;margin-top:6vw}.intro{margin-top:-18vw}}
+
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+article.featured{grid-column:1/-1;border:2px solid transparent;border-radius:22px;background:linear-gradient(#0c0c0c,#0c0c0c) padding-box,conic-gradient(from var(--a),#333,#fff,#777,#333,#d4af37,#333) border-box;box-shadow:0 20px 70px #ffffff1f;animation:spin 5s linear infinite}
+@keyframes spin{to{--a:360deg}}
+.featured .cover{position:relative;aspect-ratio:4/3;background:radial-gradient(circle at var(--x,50%) var(--y,30%),#8a8f9966,#000 70%)}
+.featured .cover b{font-size:clamp(5rem,28vw,9rem);line-height:1.1;background:linear-gradient(180deg,#fff,#6d727a 55%,#e8e8e8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.featured .cover span{font-size:.8rem}
+.featured .cover i{position:absolute;top:14px;inset-inline:0;margin:auto;width:max-content;padding:2px 14px;border-radius:99px;background:var(--g);color:#000;font:800 .75rem Cairo,sans-serif;letter-spacing:0}
+.featured h3{font-size:1.6rem;color:#fff}
