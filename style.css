@@ -84,3 +84,25 @@ article.featured{grid-column:1/-1;border:2px solid transparent;border-radius:22p
 .featured .cover span{font-size:.8rem}
 .featured .cover i{position:absolute;top:14px;inset-inline:0;margin:auto;width:max-content;padding:2px 14px;border-radius:99px;background:var(--g);color:#000;font:800 .75rem Cairo,sans-serif;letter-spacing:0}
 .featured h3{font-size:1.6rem;color:#fff}
+
+#opening{position:fixed;inset:0;z-index:50;display:grid;place-content:center;justify-items:center;gap:14px;animation:gone 0s 9s forwards}
+@keyframes gone{to{visibility:hidden}}
+.half{position:absolute;inset:0 0 auto;height:50.5%;background:#050505;z-index:-1;transition:transform 1s cubic-bezier(.8,0,.2,1)}
+.half+.half{inset:auto 0 0}
+#opening.out{pointer-events:none}
+#opening.out .half{transform:translateY(-101%)}#opening.out .half+.half{transform:translateY(101%)}
+#opening>:not(.half){transition:opacity .3s}#opening.out>:not(.half){opacity:0}
+.word{font:800 clamp(1.6rem,9vw,4rem) Inter,sans-serif;color:var(--lg);white-space:nowrap;text-shadow:0 0 30px #d4af3799;perspective:500px}
+.word span{display:inline-block;animation:drop .9s both;animation-delay:calc(var(--i)*.11s)}
+@keyframes drop{from{opacity:0;transform:translateY(50px) rotateX(90deg) scale(2);filter:blur(12px)}}
+.line{width:min(260px,65vw);height:2px;background:var(--g);transform-origin:left;animation:fill 3.2s both}
+@keyframes fill{from{transform:scaleX(0)}}
+.num{font:800 1rem Inter,sans-serif;color:var(--g)}
+.fx{position:fixed;z-index:60;pointer-events:none;font-style:normal;font-size:1.3rem;color:var(--lg)}
+.reacts{display:flex;gap:8px;margin-top:14px;direction:ltr;justify-content:center}
+.reacts button{background:#ffffff0d;border:1px solid var(--line);border-radius:99px;padding:3px 13px;font-size:1.15rem;cursor:pointer;transition:transform .15s}
+.btn{transition:transform .15s}button:active,.btn:active,.chips li:active{transform:scale(.88)}
+.party{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));inset-inline-end:18px;z-index:40;width:56px;height:56px;border:0;border-radius:50%;background:var(--g);font-size:1.5rem;cursor:pointer;animation:beat 1.8s infinite}
+@keyframes beat{50%{transform:scale(1.12);box-shadow:0 0 0 12px #d4af3722}}
+.reacts button[aria-pressed=true]{background:#d4af3750;border-color:var(--lg);transform:scale(1.18)}
+@media(prefers-reduced-motion:reduce){#opening{display:none}}
